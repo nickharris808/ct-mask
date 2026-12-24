@@ -7,7 +7,7 @@
 [![Model](https://img.shields.io/badge/model-d%3D1%20glitch--free-orange.svg)](#the-model-read-this-first)
 [![CI](https://github.com/nickharris808/ct-mask/actions/workflows/ci.yml/badge.svg)](https://github.com/nickharris808/ct-mask/actions/workflows/ci.yml)
 
-> **▶ [Try it in your browser](https://huggingface.co/spaces/nickh007/hw-verify)** — paste Verilog, get a formal constant-time verdict with the leaking signals named. No install, nothing uploaded.
+> **▶ [Try it in your browser](https://huggingface.co/spaces/nickh007/hw-verify)** — paste Verilog, get a constant-time check of its signal dependencies, with the leaking signals named. It is a syntactic check, not a formal proof. No install, nothing uploaded.
 
 
 ## Why this exists
@@ -44,7 +44,7 @@ git clone https://github.com/nickharris808/ct-mask.git && cd ct-mask
 pip install .
 ```
 
-Once published, this becomes `pip install ct-mask`.
+Do not run `pip install ct-mask`: this project has not published that name on PyPI.
 The distribution is `ct-mask`; the import name is `ctmask`.
 
 ## 30-second quickstart
